@@ -23,7 +23,7 @@ dev = [
     "pytest>=9.0.3",
     "pytest-testmon>=2.2.0",
     "pytest-xdist>=3.8.0",
-    "weasyprint>=68.0",
+    "weasyprint>=70.0",
 ]
 
 [tool.mypy]
